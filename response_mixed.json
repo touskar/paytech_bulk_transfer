@@ -1,0 +1,31 @@
+{
+  "all_success": false,
+  "total": 2,
+  "successful_count": 1,
+  "failed_count": 1,
+  "results": [
+    {
+      "external_id": "bulk_28a7a877",
+      "success": false,
+      "message": "Vous ne pouvez pas effectuer un transfer avec un montant inferieur \u00e0 100 FCFA pour les mobile money",
+      "transfer": null
+    },
+    {
+      "external_id": "bulk_1cbb1cdf",
+      "success": true,
+      "message": "Votre transfer est en cours de traitement",
+      "transfer": {
+        "id_transfer": "PYT-DEPOT-EEY3KPMJBVCNEQ",
+        "token_transfer": "PYT-TRANS-EEY3KPMJBVCNER",
+        "amount": 100,
+        "amount_xof": 100,
+        "state": "pending",
+        "destination_number": "774963831",
+        "service_name": "Wave Senegal",
+        "fee_percent": 1,
+        "created_at": "2025-12-18T20:04:20.000Z",
+        "external_id": "bulk_1cbb1cdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "all_success": true,
+  "total": 2,
+  "successful_count": 2,
+  "failed_count": 0,
+  "results": [
+    {
+      "external_id": "bulk_ab113837",
+      "success": true,
+      "message": "Votre transfer est en cours de traitement",
+      "transfer": {
+        "id_transfer": "PYT-DEPOT-EEY3KPMJBUYR07",
+        "token_transfer": "PYT-TRANS-EEY3KPMJBUYR08",
+        "amount": 100,
+        "amount_xof": 100,
+        "state": "pending",
+        "destination_number": "772457199",
+        "service_name": "Wave Senegal",
+        "service_items_id": "WAVE_SN_API_CASH_IN",
+        "fee_percent": 1,
+        "created_at": "2025-12-18T19:53:45.000Z",
+        "external_id": "bulk_ab113837",
+        "callback_url": "https://webhook.site/your-webhook",
+        "validate_at": null,
+        "failed_at": null,
+        "rejected_at": null
+      }
+    },
+    {
+      "external_id": "bulk_8cac5548",
+      "success": true,
+      "message": "Votre transfer est en cours de traitement",
+      "transfer": {
+        "id_transfer": "PYT-DEPOT-EEY3KQMJBUYR46",
+        "token_transfer": "PYT-TRANS-EEY3KQMJBUYR47",
+        "amount": 100,
+        "amount_xof": 100,
+        "state": "pending",
+        "destination_number": "774963831",
+        "service_name": "Wave Senegal",
+        "service_items_id": "WAVE_SN_API_CASH_IN",
+        "fee_percent": 1,
+        "created_at": "2025-12-18T19:53:47.000Z",
+        "external_id": "bulk_8cac5548",
+        "callback_url": "https://webhook.site/your-webhook",
+        "validate_at": null,
+        "failed_at": null,
+        "rejected_at": null
+      }
+    }
+  ]
+}
